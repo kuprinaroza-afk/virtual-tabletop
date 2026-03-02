@@ -1,0 +1,13 @@
+# Конфигурация для Amvera Cloud
+meta:
+  environment: npm
+  toolchain:
+    name: docker
+    version: "1.0"
+
+build:
+  dockerfile: Dockerfile
+
+run:
+  containerPort: 80
+  persistenceMount: /data
